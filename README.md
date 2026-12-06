@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/4fGkQsxCEmK6feSRhHnabg" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/MEMORIES_OF_YOU_--_FoxTune-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4fGkQsxCEmK6feSRhHnabg"
+    <a href="https://open.spotify.com/track/2TABt0nj3WNPXbka7nzwIt" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Hollywood_Hills_--_Sunrise_Avenue-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F2TABt0nj3WNPXbka7nzwIt"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
