@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/05SBRd4fXgn8FX7bf8BCAE" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/I_Need_Your_Love_(feat._Ellie_Goulding)_...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F05SBRd4fXgn8FX7bf8BCAE"
+    <a href="https://open.spotify.com/track/2Hy89WQAxszEUQAvpja0nx" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Hello_--_Martin_Solveig%2C_Dragonette-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F2Hy89WQAxszEUQAvpja0nx"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
