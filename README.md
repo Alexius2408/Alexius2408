@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/0GL4GRyw1sfy556VwJB7xc" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Vermissen_--_Nachtigaller_Remix_--_Juju%2C_H...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0GL4GRyw1sfy556VwJB7xc"
+    <a href="https://open.spotify.com/track/5vyN8nDztNCXYVowp4i54y" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Angstfrei_--_Pilatus-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F5vyN8nDztNCXYVowp4i54y"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
