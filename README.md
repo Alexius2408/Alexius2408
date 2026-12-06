@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/1nvTDcTCP2o84zt9Ir48Sg" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Sneaky_Link_--_Danny_Ores%2C_Thomas_Deil-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1nvTDcTCP2o84zt9Ir48Sg"
+    <a href="https://open.spotify.com/track/0ucYd22fMmsGTHY4AphcEI" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Mystic_Man_--_Afro_Ragga_Black_Star_Edit_...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0ucYd22fMmsGTHY4AphcEI"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
