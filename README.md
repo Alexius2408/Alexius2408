@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/1HP9Uf1ThRGhP3f1n5CaVV" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Doubledecker_--_FABE_BROWN-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1HP9Uf1ThRGhP3f1n5CaVV"
+    <a href="https://open.spotify.com/track/1tgJ0u12NnVLfDKxXRkRVV" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Ficket_Euch_--_Medieval_Techno_Version_--_...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1tgJ0u12NnVLfDKxXRkRVV"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
