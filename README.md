@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/0wecdk7ktyLV62hoGuCqcd" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/New_Religion_--_KUZE%2C_HEroN-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0wecdk7ktyLV62hoGuCqcd"
+    <a href="https://open.spotify.com/track/7CjmcalrGQc5maOr8MdXKx" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/die_stimmen_gewinnen_langsam_--_super_slo...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F7CjmcalrGQc5maOr8MdXKx"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
