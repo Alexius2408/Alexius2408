@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/5pDCSfBNQd7Vvuq5u8RH5q" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Waterfalls_(feat._Sam_Harper_%26_Bobby_Har...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F5pDCSfBNQd7Vvuq5u8RH5q"
+    <a href="https://open.spotify.com/track/04aAxqtGp5pv12UXAg4pkq" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Centuries_--_Fall_Out_Boy-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F04aAxqtGp5pv12UXAg4pkq"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
