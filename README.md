@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/48jec7VGB66GpZvQYlf5gf" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/All_Around_The_World_(La_La_La)_--_Techno...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F48jec7VGB66GpZvQYlf5gf"
+    <a href="https://open.spotify.com/track/4zLBcDtvYNVtF9fnG6lme3" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Sun_Goes_Down_(feat._Jasmine_Thompson)_--...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4zLBcDtvYNVtF9fnG6lme3"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
