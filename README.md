@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/0SBg4LD98telHPhC3FNdnW" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Shut_Up_And_Drive_--_Techno_Mike-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0SBg4LD98telHPhC3FNdnW"
+    <a href="https://open.spotify.com/track/5Nx67ccWilMKZbNPFtF4yz" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Land_Of_Fire_--_Tic--Tekk--Toe-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F5Nx67ccWilMKZbNPFtF4yz"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
