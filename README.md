@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/0fYVliAYKHuPmECRs1pbRf" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Renegades_--_X_Ambassadors-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0fYVliAYKHuPmECRs1pbRf"
+    <a href="https://open.spotify.com/track/5QRkWkMabF6HJmQQm2HBVX" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Ein_Kompliment_--_Sportfreunde_Stiller-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F5QRkWkMabF6HJmQQm2HBVX"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
