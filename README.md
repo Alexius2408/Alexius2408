@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/2iJuuzV8P9Yz0VSurttIV5" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Scream_%26_Shout_--_will.i.am%2C_Britney_Spea...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F2iJuuzV8P9Yz0VSurttIV5"
+    <a href="https://open.spotify.com/track/5qYT2yz53B2yb5wK7f4goK" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/That_Acid_--_Marie_Vaunt-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F5qYT2yz53B2yb5wK7f4goK"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
