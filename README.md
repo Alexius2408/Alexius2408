@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/5wmcWOQeqSgglWs4u1i4L4" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/LEBENSLANG_--_HBz_Remix_--_Tream%2C_treamibo...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F5wmcWOQeqSgglWs4u1i4L4"
+    <a href="https://open.spotify.com/track/4lLtanYk6tkMvooU0tWzG8" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Grenade_--_Bruno_Mars-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4lLtanYk6tkMvooU0tWzG8"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
