@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/7K6vpsAw7hyeoG1ITD44Uo" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Bad_Girl_--_DSTN%2C_Anika-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F7K6vpsAw7hyeoG1ITD44Uo"
+    <a href="https://open.spotify.com/track/70k5BJcKCA6raiC345tdSb" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/How_To_Save_A_Life_--_Techno_Remix_--_Disc...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F70k5BJcKCA6raiC345tdSb"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
