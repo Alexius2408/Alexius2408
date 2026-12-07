@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/3CHChh1RcBqX72OyHVMOoE" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/The_Ketchup_Song_(TECHNO_REMIX)_--_Electr...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3CHChh1RcBqX72OyHVMOoE"
+    <a href="https://open.spotify.com/track/2iIT0i0C36WRvK7WoPqWwL" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Vielleicht_Vielleicht_--_Techno_Mix_--_Orz...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F2iIT0i0C36WRvK7WoPqWwL"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
