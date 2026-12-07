@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/1jskS0QmpYtvf9yNcN9qzg" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Konye_--_DJSM-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1jskS0QmpYtvf9yNcN9qzg"
+    <a href="https://open.spotify.com/track/4P4PHxZQ1FcwQKKnfEPsAZ" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Schrei_nach_Liebe_--_Die_%C3%84rzte-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4P4PHxZQ1FcwQKKnfEPsAZ"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
