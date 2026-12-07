@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/4PfnalD9fzuJ5Kx58Bwmu5" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/All_Good_Things_(Come_To_An_End)_--_DJ_Tr...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4PfnalD9fzuJ5Kx58Bwmu5"
+    <a href="https://open.spotify.com/track/35qV5ic8pMp4TkMqsBEagL" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Tonight_(We_Are_Young)_--_Part_Time_Kille...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F35qV5ic8pMp4TkMqsBEagL"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
