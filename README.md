@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/28qkNp9shSV8AQrBwxZf48" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Dance_with_Somebody_--_Radio_Version_--_Ma...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F28qkNp9shSV8AQrBwxZf48"
+    <a href="https://open.spotify.com/track/32OlwWuMpZ6b0aN2RZOeMS" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Uptown_Funk_(feat._Bruno_Mars)_--_Mark_Ro...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F32OlwWuMpZ6b0aN2RZOeMS"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
