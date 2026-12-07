@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/645LfiINfoGnuTCoAgFeiQ" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Reverse_--_Caravan_Palace-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F645LfiINfoGnuTCoAgFeiQ"
+    <a href="https://open.spotify.com/track/1EuN0n7Dn8MTpF0xyjxBIL" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Your_Love_Gets_Me_High_--_Dougal%2C_Gammer-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1EuN0n7Dn8MTpF0xyjxBIL"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
