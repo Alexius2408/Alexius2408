@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/3Me5bYXeDXqjBVgug53Ula" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/This_Is_The_Life_--_LIZOT%2C_KYANU-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3Me5bYXeDXqjBVgug53Ula"
+    <a href="https://open.spotify.com/track/2jAfYbjoS2e73IStnGP3Tl" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Derni%C3%A8re_Danse_(Techno)_--_%CE%9BTL%CE%9BS-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F2jAfYbjoS2e73IStnGP3Tl"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
