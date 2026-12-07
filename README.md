@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/4FXC0T4TsuCQVtzqV7dmUF" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/One_More_Night_--_HardTekk_--_GIRLTEKK-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4FXC0T4TsuCQVtzqV7dmUF"
+    <a href="https://open.spotify.com/track/6t6oULCRS6hnI7rm0h5gwl" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Some_Nights_--_fun.-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F6t6oULCRS6hnI7rm0h5gwl"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
