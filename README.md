@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/1FCQEg7wOK9IIBuxx63krr" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/And_We_Danced_(feat._Ziggy_Stardust)_--_M...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1FCQEg7wOK9IIBuxx63krr"
+    <a href="https://open.spotify.com/track/1BSnpr6UvjifVg2GjZq5Wy" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Bomboclaat_--_Dropnik-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1BSnpr6UvjifVg2GjZq5Wy"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
