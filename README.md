@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/3xXovsqeITq7X8TNUKVRo4" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Vom_selben_Stern_(Hardrave_Edit)_--_Mogel...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3xXovsqeITq7X8TNUKVRo4"
+    <a href="https://open.spotify.com/track/4PfnalD9fzuJ5Kx58Bwmu5" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/All_Good_Things_(Come_To_An_End)_--_DJ_Tr...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4PfnalD9fzuJ5Kx58Bwmu5"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
