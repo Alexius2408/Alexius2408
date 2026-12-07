@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/26tToKQzQOcSUXaHkrZEto" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Blaue_Monarchie%2C_Vol._3_--_Cortex__Sound-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F26tToKQzQOcSUXaHkrZEto"
+    <a href="https://open.spotify.com/track/1KGQmd5UoLQ8ami2RyNFJJ" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/7_MANN_--_HARDWICK-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1KGQmd5UoLQ8ami2RyNFJJ"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
