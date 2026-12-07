@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/6HU5o0FrFgP12D47IAn9Qt" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Crash_the_Party_--_Mike_Candys-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F6HU5o0FrFgP12D47IAn9Qt"
+    <a href="https://open.spotify.com/track/1aE8hNxLG8eTS1jbVYu5Au" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/BETTER_DAYS_--_BLVCK_CROWZ%2C_KaaCee-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1aE8hNxLG8eTS1jbVYu5Au"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
