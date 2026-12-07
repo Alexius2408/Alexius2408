@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/45NoOYzXW67uePWEVLW9Cf" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/ICH_LIEB_DICH_JEDEN_TAG_--_AFFRONT-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F45NoOYzXW67uePWEVLW9Cf"
+    <a href="https://open.spotify.com/track/3GiORO0zRwRT3g9CCklzkQ" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/It's_That_Time_--_FISHER_Remix_--_Marlon_H...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3GiORO0zRwRT3g9CCklzkQ"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
