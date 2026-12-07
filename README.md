@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/62ks2lueZXHmHEivuyZCgG" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Mad_World_--_Techno_Remix_--_Discotekk-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F62ks2lueZXHmHEivuyZCgG"
+    <a href="https://open.spotify.com/track/7piw0SrFyHjJwOivGxdrnb" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/I_Like_To_Party_--_AXMO%2C_DJ_Junior_(TW)-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F7piw0SrFyHjJwOivGxdrnb"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
