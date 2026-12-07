@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/70k5BJcKCA6raiC345tdSb" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/How_To_Save_A_Life_--_Techno_Remix_--_Disc...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F70k5BJcKCA6raiC345tdSb"
+    <a href="https://open.spotify.com/track/3xDm3U1LiUhDeA860AiZtq" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Who_Cares_--_Die_Gebr%C3%BCder_Brett%2C_The_Elep...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3xDm3U1LiUhDeA860AiZtq"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
