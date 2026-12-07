@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/5LQzMV9ZiHe4Z83rGsLZUX" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Techno_bis_zur_Hochzeit_--_Schleini%2C_Schi...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F5LQzMV9ZiHe4Z83rGsLZUX"
+    <a href="https://open.spotify.com/track/7kX5DiuPwRlYwPAHoOHFOg" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/I_Couldn't_Care_Less_--_Leslie_Clio-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F7kX5DiuPwRlYwPAHoOHFOg"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
