@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/1f8UCzB3RqIgNkW7QIiIeP" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Heart_Skips_a_Beat_(feat._Rizzle_Kicks)_...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1f8UCzB3RqIgNkW7QIiIeP"
+    <a href="https://open.spotify.com/track/2yEPMTjt6Jp7yS9zh12ZHb" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Wenn_sie_tanzt_--_Max_Giesinger-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F2yEPMTjt6Jp7yS9zh12ZHb"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
