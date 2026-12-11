@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/4IKvewaZnwe4n3jJi3dT8t" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Somebody_That_I_Used_To_Know_(ARTBAT_x_D...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4IKvewaZnwe4n3jJi3dT8t"
+    <a href="https://open.spotify.com/track/5TV7JnCTbwPD6yIVVFJrLb" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Turn_The_Lights_Off_--_Just%C4%97%2C_Jaxstyle%2C_J...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F5TV7JnCTbwPD6yIVVFJrLb"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
