@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/2FQrifJ1N335Ljm3TjTVVf" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/A_Bar_Song_(Tipsy)_--_Shaboozey-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F2FQrifJ1N335Ljm3TjTVVf"
+    <a href="https://open.spotify.com/track/2g5kPQh1EexoG8kGZH2nOZ" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Mr._Know_It_All_--_Teddy_Swims-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F2g5kPQh1EexoG8kGZH2nOZ"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
