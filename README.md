@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/1rVNXE0DPZWB7JwvnYEcxt" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Break_the_Rules_--_Tekk_--_Schleini-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1rVNXE0DPZWB7JwvnYEcxt"
+    <a href="https://open.spotify.com/track/6XKLjJ3MaAH32e5xILIFaL" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Lost_--_Die_Gebr%C3%BCder_Brett%2C_Chacel-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F6XKLjJ3MaAH32e5xILIFaL"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
