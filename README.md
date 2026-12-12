@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/6soCYXoxKwPMIrU0hRUdgm" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Freed_From_Desire_--_Techno_Mix_--_TEKKMOD...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F6soCYXoxKwPMIrU0hRUdgm"
+    <a href="https://open.spotify.com/track/1BoW0fPK8QZw6KlVCNO8ZU" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Turn_the_Tide_--_The_Holy_Santa_Barbara%2C_...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1BoW0fPK8QZw6KlVCNO8ZU"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
