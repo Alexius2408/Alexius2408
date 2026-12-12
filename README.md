@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/676RXg2sl4XXXpC1SB3mjS" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Sucker_--_Nicolas_Julian-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F676RXg2sl4XXXpC1SB3mjS"
+    <a href="https://open.spotify.com/track/7xUYBtRTolDS6MGLu6lRAz" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Ride_--_Nico_Santos-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F7xUYBtRTolDS6MGLu6lRAz"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
