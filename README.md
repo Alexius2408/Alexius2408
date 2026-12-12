@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/38CV9iOXnOPNxf5hX2QWDb" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Heart_of_Courage_--_Hektic_Gang%2C_PdeX-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F38CV9iOXnOPNxf5hX2QWDb"
+    <a href="https://open.spotify.com/track/0wj1YxUboSYUffv7byiwum" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Supergirl_--_Techno_Version_--_Astech-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0wj1YxUboSYUffv7byiwum"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
