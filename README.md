@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/5QUQKfOB6b9rIIYT9RVbdp" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Fly_High_--_Toby_Romeo-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F5QUQKfOB6b9rIIYT9RVbdp"
+    <a href="https://open.spotify.com/track/25DgjoTlKK8KjstM4cZ8L2" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Movin'_To_The_Sun_--_HUGEL%2C_Ultra_Nat%C3%A9-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F25DgjoTlKK8KjstM4cZ8L2"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
