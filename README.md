@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/3ezoEY4TKU8frUXAYFJstC" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Sweater_Weather_--_Remzcore-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3ezoEY4TKU8frUXAYFJstC"
+    <a href="https://open.spotify.com/track/6o4oP4Ml0EmiSTG7EpO8OV" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Planet_--_EntzugszKlinique_%26_ScubaPro_Rem...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F6o4oP4Ml0EmiSTG7EpO8OV"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
