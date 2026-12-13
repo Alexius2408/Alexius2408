@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/0nK2QpDO8Asrzn0xzhq8S6" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Pinocchio_--_HIGHTKK%2C_AkrosBrutalos%2C_Tekk...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0nK2QpDO8Asrzn0xzhq8S6"
+    <a href="https://open.spotify.com/track/53l4yIq57BHIhHAEN5FQnz" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Aria_Math_--_Nicolaes-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F53l4yIq57BHIhHAEN5FQnz"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
