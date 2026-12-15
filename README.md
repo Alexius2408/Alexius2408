@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/2lWPtxEZwK9K01c0OSM29q" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Rockabye_--_Hardtekk_--_AZES%2C_Dj_SEMAHA-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F2lWPtxEZwK9K01c0OSM29q"
+    <a href="https://open.spotify.com/track/1QxLu4u4H9B9PUloRECbfR" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Kurz_mal_den_Hammel_gekeult_--_Junkzz-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1QxLu4u4H9B9PUloRECbfR"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
