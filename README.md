@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/0BGuCgY0hhEGymhNqrfZ1l" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Aloha_Heja_He_--_Sitte-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0BGuCgY0hhEGymhNqrfZ1l"
+    <a href="https://open.spotify.com/track/0Y1nM8a4dHnzqyBrgL5H8s" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Atme_Wieder_Aus_--_Schleini-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0Y1nM8a4dHnzqyBrgL5H8s"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
