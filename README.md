@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/1iGDL5iWJlYNuDryJUwf7q" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Down_On_The_Beat_--_Ren%2C_Viktus-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1iGDL5iWJlYNuDryJUwf7q"
+    <a href="https://open.spotify.com/track/2cRPkU3kkSK93bd65uLqzk" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Smoking_Gun_--_Inpatient%2C_Ren%2C_Chris_Webb...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F2cRPkU3kkSK93bd65uLqzk"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
