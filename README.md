@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/3a982fqQT7akoEiOp8O1G1" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Instigator_--_Inpatient%2C_Ren%2C_Chris_Webby-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3a982fqQT7akoEiOp8O1G1"
+    <a href="https://open.spotify.com/track/67gesi5nl78I8nVOhtfQVO" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Alles_was_wir_leben_--_Calypso%2C_Schillah%2C...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F67gesi5nl78I8nVOhtfQVO"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
