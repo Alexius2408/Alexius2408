@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/4eDYMhIin1pSLIG96f1aD0" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Addicted_To_You_--_Avicii-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4eDYMhIin1pSLIG96f1aD0"
+    <a href="https://open.spotify.com/track/0Dho96aJIZ5LJZXyPllbWA" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Best_Day_Of_My_Life_--_American_Authors-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0Dho96aJIZ5LJZXyPllbWA"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
