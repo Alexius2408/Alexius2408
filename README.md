@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/5bNDEwqT51nXFojsaK3Ilh" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Schlechtes_Vorbild_--_Sido-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F5bNDEwqT51nXFojsaK3Ilh"
+    <a href="https://open.spotify.com/track/782EcmrSvkOJw56D6vbNQk" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/I_Run_--_Ely_Oaks_Remix_--_HAVEN.%2C_Kaitlin...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F782EcmrSvkOJw56D6vbNQk"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
