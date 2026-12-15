@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/0KfvWquF435Ma8HgKu461W" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/PURSUIT_OF_HAPPINESS_(TECHNO)_--_STEVE_AO...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0KfvWquF435Ma8HgKu461W"
+    <a href="https://open.spotify.com/track/46T0HD520X84qATReE1d9A" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/The_Last_Time_--_Binum-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F46T0HD520X84qATReE1d9A"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
