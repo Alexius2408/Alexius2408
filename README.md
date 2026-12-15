@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/6ZzswYn9vqjB1CPdl31Umm" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Narcotic_--_Radio_Edit_--_Remastered_2026_...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F6ZzswYn9vqjB1CPdl31Umm"
+    <a href="https://open.spotify.com/track/48UPSzbZjgc449aqz8bxox" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Californication_--_Red_Hot_Chili_Peppers-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F48UPSzbZjgc449aqz8bxox"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
