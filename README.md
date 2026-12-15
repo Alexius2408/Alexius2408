@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/4IQurQNKcddy3AIEU5jXCJ" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Kein_Vorbei_--_Ben_Techy-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4IQurQNKcddy3AIEU5jXCJ"
+    <a href="https://open.spotify.com/track/65Kh5ahljpKAChfaoX9I3b" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Jetz_wird_wieder_in_die_H%C3%A4nde_gespuckt_--...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F65Kh5ahljpKAChfaoX9I3b"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
