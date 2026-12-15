@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/5iakZIULboBeTipLjnWLeh" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Club_Can%E2%80%99t_Even_Handle_Me_--_Mpk_Scxtt-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F5iakZIULboBeTipLjnWLeh"
+    <a href="https://open.spotify.com/track/4BmJp06aJWgP0GRFhnns5W" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/BAD_PIGGIES_(frenchcore_edit)_--_m4urice-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4BmJp06aJWgP0GRFhnns5W"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
