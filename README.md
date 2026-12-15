@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/5fF9T9SMqBKUvT06cn7kBR" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/It's_That_Time_--_Marlon_Hoffstadt%2C_DJ_Da...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F5fF9T9SMqBKUvT06cn7kBR"
+    <a href="https://open.spotify.com/track/76x1mIsCz46excW50sehDt" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/It's_That_Time_--_Dimension_Remix_--_Marlo...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F76x1mIsCz46excW50sehDt"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
