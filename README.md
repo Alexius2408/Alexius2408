@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/51Kt3qWKeKMfep11pmvLd7" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Total_Destruction_--_Mr._Techn%C3%B8%2C_N%C3%B8face-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F51Kt3qWKeKMfep11pmvLd7"
+    <a href="https://open.spotify.com/track/1AimoaSwTq4kZOoEm4is3w" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Welcome_To_The_90's_--_Low_E-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1AimoaSwTq4kZOoEm4is3w"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
