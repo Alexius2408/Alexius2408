@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/7xsq3sApTX2JxvHApdqf7l" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/You're_Somebody_Else_--_Techno_Remix_--_Te...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F7xsq3sApTX2JxvHApdqf7l"
+    <a href="https://open.spotify.com/track/6UMkq6eVk6fQA9Sb56qoe3" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Can_You_Feel_My_Heart_--_Monyal%2C_Fyloh-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F6UMkq6eVk6fQA9Sb56qoe3"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
