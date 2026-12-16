@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/3cHCSwCwhn09VwxELavmrF" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/KISSEKATT_HARDTEKK_--_(Bonus_Track)_--_SWE...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3cHCSwCwhn09VwxELavmrF"
+    <a href="https://open.spotify.com/track/1LfKg9RNfCHw7TFUVFxlLV" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/BAD_BOY_%5BHARDSTYLE%5D_--_Mark_Hennson-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1LfKg9RNfCHw7TFUVFxlLV"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
