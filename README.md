@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/2UIAvJbGvg03vVWhdUbK5X" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Fliegen_mit_den_V%C3%B6geln_--_Schillah%2C_Maytr...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F2UIAvJbGvg03vVWhdUbK5X"
+    <a href="https://open.spotify.com/track/3Do6PF80TUBeTJVGyuaiUQ" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Adrenalin_--_Remix_--_The_Boy_The_G%2C_Mille...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3Do6PF80TUBeTJVGyuaiUQ"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
