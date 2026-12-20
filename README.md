@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/00mf11sBcrnrAbC4lSYoza" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/One_Day_--_Jason_Wats-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F00mf11sBcrnrAbC4lSYoza"
+    <a href="https://open.spotify.com/track/0wydWEcXwdNrGz0yQ8yIH9" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Chasing_The_Sun_--_Tiscore-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0wydWEcXwdNrGz0yQ8yIH9"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
