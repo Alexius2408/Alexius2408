@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/4X43Dd0BFy8QqsaWFJfu81" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Lass_mich_frei_--_KICKARTZ_Remix_--_FEDX%2C_...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4X43Dd0BFy8QqsaWFJfu81"
+    <a href="https://open.spotify.com/track/39y6wQRcQpaSQlHVhnRtI5" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/It's_Magic_Away_(Slowtempo)_--_OMB%2C_r0pss-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F39y6wQRcQpaSQlHVhnRtI5"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
