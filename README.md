@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/0DDNUZBvDJaUydaq1tnIOl" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/%C3%9Cbersteiger_--_Die_Gebr%C3%BCder_Brett_%26_Greb_...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0DDNUZBvDJaUydaq1tnIOl"
+    <a href="https://open.spotify.com/track/0bq4BDPG7xItVApkqe4MUW" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/FEEL_THAT_F*CKING_TECHNO_--_KALT.-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0bq4BDPG7xItVApkqe4MUW"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
