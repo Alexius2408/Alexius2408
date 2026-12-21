@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/3yC9bMrdhoNLjLXENOpxz8" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Kommende_Zeiten_--_Danny_The_Kay_Remix_--_...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3yC9bMrdhoNLjLXENOpxz8"
+    <a href="https://open.spotify.com/track/3AA1adpDfg6TzULt0ugSMn" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/l'amour_toujours_tekkno_--_TEKKNO-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3AA1adpDfg6TzULt0ugSMn"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
