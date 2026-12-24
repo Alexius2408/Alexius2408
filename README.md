@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/0Hf4aIJpsN4Os2f0y0VqWl" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Feel_This_Moment_(feat._Christina_Aguile...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0Hf4aIJpsN4Os2f0y0VqWl"
+    <a href="https://open.spotify.com/track/3bC1ahPIYt1btJzSSEyyrF" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Whistle_--_Flo_Rida-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3bC1ahPIYt1btJzSSEyyrF"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
