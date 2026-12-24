@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/58WOkUl3O9LvLZjdhiQvIX" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/El_Mismo_Sol_--_Alvaro_Soler-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F58WOkUl3O9LvLZjdhiQvIX"
+    <a href="https://open.spotify.com/track/4zLBcDtvYNVtF9fnG6lme3" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Sun_Goes_Down_(feat._Jasmine_Thompson)_--...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4zLBcDtvYNVtF9fnG6lme3"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
