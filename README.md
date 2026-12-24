@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/5dSRWzOAKd5ETqERjdqkGx" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/PLAY_--_Natte_Visstick%2C_Nathalie_Blue-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F5dSRWzOAKd5ETqERjdqkGx"
+    <a href="https://open.spotify.com/track/5kMVmqVqIw1x6kNLJrK8cD" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Bass_Go_--_Ian_Crank-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F5kMVmqVqIw1x6kNLJrK8cD"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
