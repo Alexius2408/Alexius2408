@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/1bEKDgkgl3VbriiScK7bbj" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/DUNKELHEIT_DER_NACHT_--_Le_Mistre-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1bEKDgkgl3VbriiScK7bbj"
+    <a href="https://open.spotify.com/track/77BDsJnVtlvijlgyFgLC0x" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/PRAYER_IN_C_--_Hardtekk_Sped_Up_--_HEXDLES...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F77BDsJnVtlvijlgyFgLC0x"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
