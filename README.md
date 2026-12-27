@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/68t4l7DkitzAhJCHIW8sWf" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Ganjaman_(Uptempo_SPED_UP_Version)_--_Alf...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F68t4l7DkitzAhJCHIW8sWf"
+    <a href="https://open.spotify.com/track/0PDshSPgqtD7lYQmQIN147" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Drop_It_--_Original_Mix_--_3_Steps_Ahead-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F0PDshSPgqtD7lYQmQIN147"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
