@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/2k2blhbZPiA8wt7I2WqueS" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/A_Little_Bit_Of_Peace_--_Dope_Amine-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F2k2blhbZPiA8wt7I2WqueS"
+    <a href="https://open.spotify.com/track/4lqXHIlyWwiOhLeLg5UbVv" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/La_La_La_--_Nicolas_J-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4lqXHIlyWwiOhLeLg5UbVv"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
