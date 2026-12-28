@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/3kx8b4sfaxtFVKVUKNrlmt" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Black_Out_Days_--_TECHNO_--_DAXTX-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3kx8b4sfaxtFVKVUKNrlmt"
+    <a href="https://open.spotify.com/track/3FGHpUsmtyUNq0hN9q51Af" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/TATTOO_--_HARDSTYLE_--_HARD_DEMON%2C_Mr_Demo...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3FGHpUsmtyUNq0hN9q51Af"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
