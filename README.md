@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/7vnzVvbV3WuB87qThRvmeC" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/ESCAPE_--_Psychoweapon%2C_Polyharm%2C_SAW_UNI...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F7vnzVvbV3WuB87qThRvmeC"
+    <a href="https://open.spotify.com/track/6LvC4nm62BQGESBPhwgpgg" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Broken_Inside_--_Namara-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F6LvC4nm62BQGESBPhwgpgg"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
