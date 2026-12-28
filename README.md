@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/4kcgrgZhd4h8chSAJ86mIq" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/EWIGKEIT_--_REMIX_--_erob%C3%A9%2C_KXXMA%2C_Lyfrix-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4kcgrgZhd4h8chSAJ86mIq"
+    <a href="https://open.spotify.com/track/3MIEjaXVnarPOjaKqqetPC" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Besoffen_im_Osten_--_ArniTheSavage%2C_Schil...-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3MIEjaXVnarPOjaKqqetPC"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
