@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/2xfyv0R1uKru1oiA68fThB" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/Blow_--_Pokeyz%2C_Kratos%2C_Bloomee-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F2xfyv0R1uKru1oiA68fThB"
+    <a href="https://open.spotify.com/track/1QIAkKPzJ1OUg3YuSRoTdt" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/So_What_--_Nic_Johnston%2C_ANLIL-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1QIAkKPzJ1OUg3YuSRoTdt"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
