@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/1Kqj3nT3AqPYEmUy4b1pTm" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/I_Wanna_Live_(Hypertechno)_--_Odium-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F1Kqj3nT3AqPYEmUy4b1pTm"
+    <a href="https://open.spotify.com/track/3qsBXmsptOTE6v8W2WbZkN" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Young_%26_Rough_--_Mashmex%2C_Van_Der_Karsten-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F3qsBXmsptOTE6v8W2WbZkN"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
