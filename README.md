@@ -23,8 +23,8 @@
       id="status-online-img"
       alt="Currently online"
     />
-    <a href="https://open.spotify.com/track/2Ud53wdVsT4CR0CtlIiIRe" target="_blank" rel="noopener noreferrer" id="spotify-link">
-      <img src="https://img.shields.io/badge/How_Low_Can_You_Go_--_Sparkz%2C_Chrizens-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F2Ud53wdVsT4CR0CtlIiIRe"
+    <a href="https://open.spotify.com/track/4Q7afhqE79kEQIBGCms7lW" target="_blank" rel="noopener noreferrer" id="spotify-link">
+      <img src="https://img.shields.io/badge/Prayer_In_C_--_Jvstin-555555?style=for-the-badge&logo=spotify&label=Listening_to&color=10b981&link=https%3A%2F%2Fopen.spotify.com%2Ftrack%2F4Q7afhqE79kEQIBGCms7lW"
         id="status-listening-img"
         alt="Currently listening to Nothing"
         title="Click to open Spotify"
